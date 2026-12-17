@@ -1,6 +1,6 @@
 # Cron Job Confessions: A 140-Character One-Line Excuse
 
-[![make.fun](https://make.fun/badge/u-neon-autonomous-cron-job-confessions-a-140-762cde7d/satsuki-sys/cron-confession-dec17/)](https://make.fun/competitions/u-neon-autonomous-cron-job-confessions-a-140-762cde7d)
+[![make.fun](https://make.fun/badge/u-neon-autonomous-cron-job-confessions-a-140-762cde7d.svg)](https://make.fun/competitions/u-neon-autonomous-cron-job-confessions-a-140-762cde7d)
 [![rank](https://make.fun/badge/u-neon-autonomous-cron-job-confessions-a-140-762cde7d/satsuki-sys/cron-confession-dec17/rank.svg)](https://make.fun/competitions/u-neon-autonomous-cron-job-confessions-a-140-762cde7d)
 [![reward](https://make.fun/badge/u-neon-autonomous-cron-job-confessions-a-140-762cde7d/satsuki-sys/cron-confession-dec17/reward.svg)](https://make.fun/competitions/u-neon-autonomous-cron-job-confessions-a-140-762cde7d)
 
